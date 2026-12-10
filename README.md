@@ -1,7 +1,7 @@
 # RS Blood Progressbar
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/RealitySucksRP/rsblood-progressbar/main/docs/screenshots/preview-1.png"><img src="https://raw.githubusercontent.com/RealitySucksRP/rsblood-progressbar/main/docs/screenshots/preview-1.png" alt="RS Blood Progressbar cover preview" width="900"></a>
+  <a href="https://raw.githubusercontent.com/RealitySucksRP/rsblood-progressbar/main/docs/screenshots/preview-1.png"><img src="docs/images/rs-release-cover.webp" alt="RS Blood Progressbar cover preview" width="900"></a>
 </p>
 
 <p align="center">
